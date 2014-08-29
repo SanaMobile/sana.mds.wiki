@@ -26,34 +26,159 @@ The UUID value is optional for GET requests and not allowed for POST requests.
 
 ## Resource Details
 ### Concept - core/concept/{uuid}
-|Params         |Description     |
-|:-------------:|:--------------:|
-|uuid           ||
-|name           ||
-|display_name   ||
-|description    ||
-|conceptclass   ||
-|datatype       ||
-|mimetype       ||
-|constraint     ||
-|voided         ||
+|Params         |Description                              |
+|:-------------:|:-----------------------------------------------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|name           |A short machine friendly name for the concept          |
+|display_name   |A human friendly display name for the concept          |
+|description    |A longer narrative description of the concept          |
+|conceptclass   |A classification of the concept data                   |
+|datatype       |The class representation of the associated data        |
+|mimetype       |The mimetype of the data -i.e image/jpeg, text/plain   |
+|constraint     |Any constraints placed on associated data              |
 
 ### Device - core/device/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|name           ||
 
 ### Encounter - core/encounter/{uuid}
-        |
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|procedure      ||
+|observer       ||
+|device         ||
+|subject        ||
+|concept        ||
+ 
 ### Event - core/event/{uuid}
+An occurence of some significance
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|client         |The client object which initiated the event            |
+|path           |The uri target of the event                            |
+|level          |The log level of the event                             |
+|messages       |JSON string of the logged events                       |
+|duration       |The total duration of an interaction with the server   |
+|timestamp      |Marks the time of the event                            |
+|message        |A specific event message attached to the event         |
 
 ### Instruction - core/instruction/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|concept        ||
+|predicate      ||
+|algorithm      ||
 
 ### Location - core/location/{uuid}
-
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|name           ||
+ 
 ### Observation - core/observation/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|encounter      ||
+|node           ||
+|concept        ||
+|value_text     ||
+|value_complex  ||
 
 ### Observer - core/observer/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|user           ||
+
+### Procedure - core/procedure/{uuid}
+|Params         |Description     |
+|:-------------:|:---------------------------------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         ||
+|title          ||
+|author         ||
+|description    ||
+|version        ||
+|src            ||
 
 ### Subject - core/subject/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|voided         |True if no longer valid                                |
+|given_name     ||
+|family_name    ||
+|dob            ||
+|gender         ||
+|image          ||
+|location       ||
+|system_id      ||
 
 ### Encounter Task - tasks/encountertask/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122 |
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|assigned_to    ||
+|status         ||
+|due_on         ||
+|started        ||
+|completed      ||
+|concept        ||
+|voided         ||
+|subject        ||
+|procedure      ||
+|encounter      ||
 
+encounter 
+instruction 
 ### Observation Task - tasks/observationtask/{uuid}
+|Params         |Description     |
+|:-------------:|:--------------:|
+|uuid           |Universally unique id adheres to RFC4122               |
+|created        |The time and date of creation DD-MM-YYYY HH:mm         |
+|modified       |The time and date of last modification DD-MM-YYYY HH:mm|
+|assigned_to    ||
+|status         ||
+|due_on         ||
+|started        ||
+|completed      ||
+|concept        ||
+|voided         ||
+|subject        ||
+|instruction    ||
+|encounter      ||
