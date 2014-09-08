@@ -1,3 +1,3 @@
 # Data Model
 
-![Text] (/images/core_models.png)
+![Text] (/images/core_model.png)
