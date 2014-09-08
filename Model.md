@@ -1,3 +1,3 @@
 # Data Model
 
-![Text] (/wiki/images/core_model.png)
+![Text] (https://github.com/SanaHealth/sana.mds/wiki/images/core_model.png)
