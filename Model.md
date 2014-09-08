@@ -1,3 +1,3 @@
 # Data Model
 
-![Text] (/images/core_model.png)
+![Text] (/wiki/images/core_model.png)
