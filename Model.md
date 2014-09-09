@@ -36,5 +36,5 @@ The diagram below presents a slightly abstracted view of the core.models in that
   * Observer
 * `mds.core.models.procedure`
   * Procedure
-*`mds.core.models.subject`
+* `mds.core.models.subject`
   * Subject
