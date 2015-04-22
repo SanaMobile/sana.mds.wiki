@@ -46,7 +46,7 @@ Requests can be sent to the server using any REST client, either as a browser pl
 ### Command Line - Curl
 * Example GET to localhost:<br/>`curl --basic admin:Sanamobile1 -H "Accept: application/json" http://127.0.0.1:8000/core/concept/`
 * Example POST to localhost:<br/>`curl -H "Accept: application/json" -H "Content-Type: application/json; charset=UTF-8" -X POST -d '{"username":"admin","password":"Sanamobile1"}' http://127.0.0.1:8000/core/session/
-`
+
 ### Browser Based Client
 Most major browsers have a REST client plugin. For the Google Chrome browser, we recommend using the [Postman REST Client](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en), available in the Chrome web store. If using Postman, a sample collection may be downloaded her:<br/>
 
