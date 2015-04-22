@@ -44,7 +44,7 @@ The UUID value is optional for GET requests and not allowed for POST requests.
 Requests can be sent to the server using any REST client, either as a browser plugin or from a command line.
 
 ### Command Line - Curl
-* Example GET to localhost:<br/>`curl --basic admin:Sanamobile1 -H "Accpt: application/json" http://127.0.0.1:8000/core/concept/`
+* Example GET to localhost:<br/>`curl --basic admin:Sanamobile1 -H "Accept: application/json" http://127.0.0.1:8000/core/concept/`
 * Example POST to localhost:<br/>`curl -H "Accept: application/json" -H "Content-Type: application/json; charset=UTF-8" -X POST -d '{"username":"admin","password":"Sanamobile1"}' http://127.0.0.1:8000/core/session/
 `
 ### Browser Based Client
