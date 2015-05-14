@@ -61,10 +61,10 @@ Requests can be sent to the server using any REST client, either as a browser pl
 #### Browser Based Client
 Most major browsers have a REST client plugin. For the Google Chrome browser, we recommend using the [Postman REST Client](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en), available in the Chrome web store. If using Postman, a sample collection may be downloaded her:<br/>
 
-<br/>The example collection will require setting up an environment with following parameters utilized in the request urls as `{{scheme}}://{{host}}:{{port}}/{{path_prefix}}`
+<br/>The example collection will require setting up an environment with following parameters utilized in the request urls as `{{scheme}}://{{host}}{{port}}/{{path_prefix}}`
 
 * **scheme** http or https
 * **host** The ip address or hostname of the server
-* **port** Port value 
-* **path_prefix** Normally empty
+* **port** Port value, normally empty but included ':' if not
+* **path_prefix** Normally should be __mds/__
 
