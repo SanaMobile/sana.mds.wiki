@@ -59,7 +59,9 @@ Requests can be sent to the server using any REST client, either as a browser pl
 * Example POST to localhost:<br/>`curl -H "Accept: application/json" -H "Content-Type: application/json; charset=UTF-8" -X POST -d '{"username":"admin","password":"Sanamobile1"}' http://127.0.0.1:8000/core/session/
 
 #### Browser Based Client
-Most major browsers have a REST client plugin. For the Google Chrome browser, we recommend using the [Postman REST Client](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en), available in the Chrome web store. If using Postman, a sample collection may be downloaded her:<br/>
+Most major browsers have a REST client plugin. For the Google Chrome browser, we recommend using the [Postman REST Client](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en), available in the Chrome web store. If using Postman, a sample collection may be downloaded here:<br/>
+
+[mds-current postman](http://demo.sana.csail.mit.edu/downloads/mds2/mds2.json)
 
 <br/>The example collection will require setting up an environment with following parameters utilized in the request urls as `{{scheme}}://{{host}}{{port}}/{{path_prefix}}`
 
